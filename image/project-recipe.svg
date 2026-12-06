@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360" role="img" aria-label="SpiceRoute Recipe Finder preview">
+  <defs>
+    <linearGradient id="recBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4338ca"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="360" fill="url(#recBg)"/>
+  <!-- Search bar -->
+  <rect x="54" y="42" width="492" height="48" rx="24" fill="#ffffff"/>
+  <circle cx="86" cy="66" r="10" fill="none" stroke="#4f46e5" stroke-width="3"/>
+  <line x1="93" y1="73" x2="100" y2="80" stroke="#4f46e5" stroke-width="3" stroke-linecap="round"/>
+  <text x="114" y="72" font-family="sans-serif" font-size="16" fill="#64748b">Search quick healthy recipes...</text>
+  <!-- Two Recipe Cards -->
+  <rect x="54" y="114" width="234" height="202" rx="16" fill="#ffffff"/>
+  <rect x="70" y="130" width="202" height="104" rx="12" fill="#ffedd5"/>
+  <circle cx="171" cy="182" r="34" fill="#f97316"/>
+  <circle cx="171" cy="182" r="22" fill="#fed7aa"/>
+  <rect x="70" y="248" width="146" height="14" rx="7" fill="#1e293b"/>
+  <rect x="70" y="274" width="180" height="10" rx="5" fill="#94a3b8"/>
+  <rect x="70" y="292" width="90" height="10" rx="5" fill="#cbd5e1"/>
+
+  <rect x="312" y="114" width="234" height="202" rx="16" fill="#ffffff"/>
+  <rect x="328" y="130" width="202" height="104" rx="12" fill="#dcfce7"/>
+  <circle cx="429" cy="182" r="34" fill="#16a34a"/>
+  <circle cx="429" cy="182" r="22" fill="#bbf7d0"/>
+  <rect x="328" y="248" width="154" height="14" rx="7" fill="#1e293b"/>
+  <rect x="328" y="274" width="174" height="10" rx="5" fill="#94a3b8"/>
+  <rect x="328" y="292" width="110" height="10" rx="5" fill="#cbd5e1"/>
+</svg>

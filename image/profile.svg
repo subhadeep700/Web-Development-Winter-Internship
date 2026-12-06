@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320" role="img" aria-label="Developer avatar illustration">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </linearGradient>
+    <linearGradient id="shirtGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="320" rx="160" fill="url(#bgGrad)"/>
+  <circle cx="250" cy="70" r="24" fill="#38bdf8" opacity="0.18"/>
+  <circle cx="66" cy="242" r="32" fill="#0ea5e9" opacity="0.15"/>
+  <!-- Shoulders -->
+  <path d="M56 296 C62 230, 108 210, 160 210 C212 210, 258 230, 264 296 Z" fill="url(#shirtGrad)"/>
+  <!-- Collar -->
+  <path d="M132 212 L160 236 L188 212" fill="none" stroke="#e0f2fe" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Neck -->
+  <rect x="142" y="178" width="36" height="40" rx="14" fill="#f1c29b"/>
+  <!-- Head -->
+  <ellipse cx="160" cy="134" rx="52" ry="58" fill="#f5cca8"/>
+  <!-- Hair -->
+  <path d="M107 125 C106 80, 134 62, 162 62 C194 62, 215 84, 213 125 C205 102, 186 94, 160 96 C135 98, 118 106, 107 125 Z" fill="#0f172a"/>
+  <!-- Glasses -->
+  <rect x="122" y="122" width="32" height="22" rx="6" fill="none" stroke="#1e293b" stroke-width="3.5"/>
+  <rect x="166" y="122" width="32" height="22" rx="6" fill="none" stroke="#1e293b" stroke-width="3.5"/>
+  <line x1="154" y1="132" x2="166" y2="132" stroke="#1e293b" stroke-width="3.5"/>
+  <!-- Eyes -->
+  <circle cx="138" cy="133" r="3.5" fill="#0f172a"/>
+  <circle cx="182" cy="133" r="3.5" fill="#0f172a"/>
+  <!-- Smile -->
+  <path d="M144 160 Q160 172 176 160" fill="none" stroke="#854d27" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Code badge -->
+  <rect x="198" y="226" width="64" height="32" rx="10" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/>
+  <text x="230" y="247" text-anchor="middle" font-family="monospace" font-size="14" font-weight="bold" fill="#38bdf8">&lt;/&gt;</text>
+</svg>
