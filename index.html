@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Subhadeep | Web Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#about" class="logo">Subhadeep<span>.dev</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="section about-section">
+      <div class="container about-layout">
+        <div class="about-media">
+          <img
+            src="images/profile.svg"
+            alt="Illustrated portrait avatar of Subhadeep wearing glasses with a developer code badge"
+            class="profile-img"
+            width="280"
+            height="280"
+          >
+        </div>
+        <div class="about-content">
+          <span class="eyebrow">Front-End Web Developer</span>
+          <h1>Hi, I'm Subhadeep — building clean, responsive web experiences.</h1>
+          <p>
+            I design and build accessible, mobile-first websites with semantic HTML5 and modern CSS3.
+            I enjoy turning ideas into fast, structured interfaces that look sharp on both laptops
+            and smartphones.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section skills-section">
+      <div class="container">
+        <h2>Skills</h2>
+        <p class="section-subtitle">Core technologies and practices I use to craft modern web pages.</p>
+        <ul class="skills-list">
+          <li>HTML5 &amp; Semantic Markup</li>
+          <li>CSS3, Flexbox &amp; CSS Grid</li>
+          <li>Responsive Mobile-First Design</li>
+          <li>JavaScript (ES6+)</li>
+          <li>Chrome DevTools &amp; Debugging</li>
+          <li>Git, GitHub &amp; VS Code</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects-section">
+      <div class="container">
+        <h2>Projects</h2>
+        <p class="section-subtitle">Selected builds demonstrating clean layout, typography, and responsive design.</p>
+        <div class="projects-grid">
+          <article class="project-card">
+            <img
+              src="images/project-weather.svg"
+              alt="WeatherPulse Dashboard interface showing 27 degrees Celsius forecast and three-day outlook cards"
+              class="project-img"
+            >
+            <div class="project-body">
+              <h3>WeatherPulse Dashboard</h3>
+              <p>
+                A responsive weather forecast interface displaying real-time temperature cards,
+                hourly conditions, and clean atmospheric visuals across desktop and mobile screens.
+              </p>
+              <a href="#contact" class="btn btn-card">View Details</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img
+              src="images/project-tasks.svg"
+              alt="FlowTask Manager web application displaying a progress bar and daily task checklist"
+              class="project-img"
+            >
+            <div class="project-body">
+              <h3>FlowTask Manager</h3>
+              <p>
+                A productivity board with status tags, completion progress tracking, and keyboard-friendly
+                controls engineered with CSS Grid and accessible form states.
+              </p>
+              <a href="#contact" class="btn btn-card">View Details</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img
+              src="images/project-recipe.svg"
+              alt="SpiceRoute Recipe Finder layout featuring a search bar and two illustrated dish cards"
+              class="project-img"
+            >
+            <div class="project-body">
+              <h3>SpiceRoute Recipe Finder</h3>
+              <p>
+                A searchable recipe gallery featuring filterable meal cards, balanced whitespace,
+                and smooth hover transitions tailored for quick browsing on phones.
+              </p>
+              <a href="#contact" class="btn btn-card">View Details</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <h2>Contact</h2>
+        <p class="section-subtitle">Have a project idea or question? Send a message using the form below.</p>
+        <form class="contact-form" action="#" method="post">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your full name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Subhadeep. Built with semantic HTML5 &amp; CSS3.</p>
+      <p>
+        HTML Reference:
+        <a
+          href="https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          MDN HTML Basics Guide
+        </a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
